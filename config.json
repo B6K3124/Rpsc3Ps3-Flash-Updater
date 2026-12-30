@@ -1,0 +1,9 @@
+{
+  "rpcs3_dir": "C:\\Users\\B6k\\Desktop\\Spil\\Rpsc3",
+  "downloads_dir": "pkgs",
+  "auto_connect_on_start": true,
+  "include_unlisted_hdd0_games": false,
+  "psn_timeout_seconds": 20,
+  "max_parallel_checks": 8,
+  "verify_tls": false
+}

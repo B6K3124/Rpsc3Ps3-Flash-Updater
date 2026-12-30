@@ -1,0 +1,35 @@
+2026-12-30 14:50:03 [INFO] CLI check finished: 25 serial(s) queried
+2026-12-30 14:50:10 [WARN] Download attempt 1 failed for BLES01951 v01.01: SHA-1 mismatch; retrying…
+2026-12-30 14:50:14 [WARN] Download attempt 2 failed for BLES01951 v01.01: SHA-1 mismatch; retrying…
+2026-12-30 14:50:20 [ERROR] Download failed: BLES01951 v01.01: Download failed after 3 attempts: SHA-1 mismatch
+2026-12-30 14:51:47 [INFO] Downloaded BLES01951 v01.01 -> C:\Users\B6k\Desktop\Spil\ps3-updates\pkgs\BLES01951\EP0700-BLES01951_00-NARUTONS3PATCH00-A0101-V0100-PE.pkg
+2026-12-30 14:51:52 [INFO] Installing BLES01951 v01.01: C:\Users\B6k\Desktop\Spil\Rpsc3\rpcs3.exe --headless --installpkg C:\Users\B6k\Desktop\Spil\ps3-updates\pkgs\BLES01951\EP0700-BLES01951_00-NARUTONS3PATCH00-A0101-V0100-PE.pkg
+2026-12-30 14:52:17 [INFO] Downloaded BLES00158 v01.10 -> C:\Users\B6k\Desktop\Spil\ps3-updates\pkgs\BLES00158\EP0001-BLES00158_00-ASSASSINPATCH001-PE.pkg
+2026-12-30 14:52:18 [INFO] Installing BLES00158 v01.10: C:\Users\B6k\Desktop\Spil\Rpsc3\rpcs3.exe --headless --installpkg C:\Users\B6k\Desktop\Spil\ps3-updates\pkgs\BLES00158\EP0001-BLES00158_00-ASSASSINPATCH001-PE.pkg
+2026-12-30 14:52:28 [INFO] PSN Update Manager GUI started
+2026-12-30 14:52:30 [INFO] PSN check finished: 15 with updates, 2 up to date, 0 error(s)
+2026-12-30 14:52:44 [INFO] PSN Update Manager GUI started
+2026-12-30 14:52:45 [INFO] PSN check finished: 15 with updates, 2 up to date, 0 error(s)
+2026-12-30 14:53:18 [INFO] PSN Update Manager GUI started
+2026-12-30 14:53:20 [INFO] PSN check finished: 15 with updates, 2 up to date, 0 error(s)
+2026-12-30 14:53:25 [INFO] Downloaded BLES00893 v01.01 -> EP1010-BLES00893_00-PATCH00000000001-A0101-V0100-PE.pkg (downloaded, SHA-1 verified)
+2026-12-30 14:53:26 [INFO] Installing BLES00893 v01.01: C:\Users\B6k\Desktop\Spil\Rpsc3\rpcs3.exe --headless --installpkg C:\Users\B6k\Desktop\Spil\ps3-updates\pkgs\BLES00893\EP1010-BLES00893_00-PATCH00000000001-A0101-V0100-PE.pkg
+2026-12-30 14:53:47 [INFO] Downloaded BLES02014 v01.01 -> C:\Users\B6k\Desktop\Spil\ps3-updates\pkgs\BLES02014\EP0700-BLES02014_00-NARUTOUNSR000000-A0101-V0100-PE.pkg
+2026-12-30 14:54:05 [INFO] Downloaded BLES02014 v01.02 -> C:\Users\B6k\Desktop\Spil\ps3-updates\pkgs\BLES02014\EP0700-BLES02014_00-NARUTOUNSR000000-A0102-V0100-PE.pkg
+2026-12-30 14:54:10 [INFO] Downloaded BLES02014 v01.03 -> C:\Users\B6k\Desktop\Spil\ps3-updates\pkgs\BLES02014\EP0700-BLES02014_00-NARUTOUNSR000000-A0103-V0101-PE.pkg
+2026-12-30 14:54:17 [INFO] Installing BLES02014 v01.01: C:\Users\B6k\Desktop\Spil\Rpsc3\rpcs3.exe --headless --installpkg C:\Users\B6k\Desktop\Spil\ps3-updates\pkgs\BLES02014\EP0700-BLES02014_00-NARUTOUNSR000000-A0101-V0100-PE.pkg
+2026-12-30 14:54:17 [INFO] Installing BLES02014 v01.02: C:\Users\B6k\Desktop\Spil\Rpsc3\rpcs3.exe --headless --installpkg C:\Users\B6k\Desktop\Spil\ps3-updates\pkgs\BLES02014\EP0700-BLES02014_00-NARUTOUNSR000000-A0102-V0100-PE.pkg
+2026-12-30 14:54:18 [INFO] Installing BLES02014 v01.03: C:\Users\B6k\Desktop\Spil\Rpsc3\rpcs3.exe --headless --installpkg C:\Users\B6k\Desktop\Spil\ps3-updates\pkgs\BLES02014\EP0700-BLES02014_00-NARUTOUNSR000000-A0103-V0101-PE.pkg
+2026-12-30 14:54:53 [INFO] PSN Update Manager GUI started
+2026-12-30 14:54:54 [INFO] PSN check finished: 13 with updates, 4 up to date, 0 error(s)
+2026-12-30 14:55:14 [INFO] PSN Update Manager GUI started
+2026-12-30 14:55:15 [INFO] PSN check finished: 13 with updates, 4 up to date, 0 error(s)
+2026-12-30 14:55:25 [INFO] CLI check finished: 25 serial(s) queried
+2026-12-30 14:56:31 [INFO] PSN Update Manager GUI started
+2026-12-30 14:56:33 [INFO] PSN check finished: 13 with updates, 4 up to date, 0 error(s)
+2026-12-30 14:57:31 [INFO] Downloaded BLES01146 v01.01 -> EP0001-BLES01146_00-SPLINTERCELLTRIO-A0101-V0100-PE.pkg (downloaded, SHA-1 verified)
+2026-12-30 14:57:35 [INFO] Installing BLES01146 v01.01: C:\Users\B6k\Desktop\Spil\Rpsc3\rpcs3.exe --headless --installpkg C:\Users\B6k\Desktop\Spil\ps3-updates\pkgs\BLES01146\EP0001-BLES01146_00-SPLINTERCELLTRIO-A0101-V0100-PE.pkg
+2026-12-30 15:30:49 [INFO] PSN check finished: 12 with updates, 5 up to date, 0 error(s)
+2026-12-30 15:41:42 [INFO] Downloaded BLES00269 v01.01 -> EP0002-BLES00269_00-PROTOPATCH000001-A0101-V0100-PE.pkg (downloaded, SHA-1 verified)
+2026-12-30 15:41:55 [INFO] Installing BLES00269 v01.01: C:\Users\B6k\Desktop\Spil\Rpsc3\rpcs3.exe --headless --installpkg C:\Users\B6k\Desktop\Spil\ps3-updates\pkgs\BLES00269\EP0002-BLES00269_00-PROTOPATCH000001-A0101-V0100-PE.pkg
+2026-12-30 16:00:48 [INFO] PSN Update Manager GUI started
